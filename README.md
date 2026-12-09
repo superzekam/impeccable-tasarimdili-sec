@@ -1,46 +1,46 @@
 # Impeccable
 
-The bar for what you ship when you build with AI agents. Inside your agent, Impeccable removes slop, improves what's there, creates what's new, and checks the result with `critique` and `audit`.
+Yapay zekâ ajanlarıyla inşa ederken teslim ettiğiniz işin kalite ölçütü. Agent'ınızın içinde Impeccable gereksiz tasarım klişelerini kaldırır, mevcut işleri iyileştirir, yenilerini oluşturur ve sonucu `critique` ile `audit` kullanarak kontrol eder.
 
-From your project root:
+Proje dizininizin kökünden:
 
 ```bash
 npx impeccable install
 ```
 
-It installs the skills for your coding tools. No account needed.
+Kodlama araçlarınıza ilgili skill'leri kurar. Hesap gerektirmez.
 
-Reload your coding tool, then run `/impeccable init` in your agent (`$impeccable init` on Codex).
+Kodlama aracınızı yeniden yükleyin, ardından agent'ınızda `/impeccable init` komutunu çalıştırın (Codex'te `$impeccable init`).
 
-Works with Claude Code, Cursor, Codex CLI, GitHub Copilot, Devin, Replit Agent, Gemini CLI, Grok Build, OpenCode, Google Antigravity, Kiro, Trae, Rovo Dev, Qoder, Mistral Vibe, Pi, Hermes Agent, DeepSeek Harness, Veto, and Muse. Full docs live at [impeccable.style/docs](https://impeccable.style/docs).
+Claude Code, Cursor, Codex CLI, GitHub Copilot, Devin, Replit Agent, Gemini CLI, Grok Build, OpenCode, Google Antigravity, Kiro, Trae, Rovo Dev, Qoder, Mistral Vibe, Pi, Hermes Agent, DeepSeek Harness ve Muse ile çalışır.
 
-| Without Impeccable | With Impeccable |
+| Impeccable olmadan | Impeccable ile |
 |---|---|
-| ![Villa Castagneto built without Impeccable: cream background, a thin serif headline with an italic accent, two pill buttons, and flat vector illustrations in rounded cards](https://github.com/pbakaus/impeccable/raw/main/docs/images/readme-without.webp) | ![Villa Castagneto built with Impeccable: a full-bleed engraved night scene of the villa on its cliff above the sea, a condensed cream and vermilion headline, and a month strip along the bottom](https://github.com/pbakaus/impeccable/raw/main/docs/images/readme-with.webp) |
+| ![Impeccable olmadan yapılmış Villa Castagneto: krem arka plan, ince serif başlık, italik vurgu, iki kapsül düğme ve yuvarlak kartlarda düz vektör illüstrasyonlar](https://github.com/pbakaus/impeccable/blob/main/cases/villa-castagneto-without.png?raw=true) | ![Impeccable ile yapılmış Villa Castagneto: sıcak zemin, dekoratif düzen, kontrastlı tipografi ve özgün illüstrasyonlar](https://github.com/pbakaus/impeccable/blob/main/cases/villa-castagneto-with.png?raw=true) |
 
-Same model (Fable 5.1), same brief: a fourteen-room family guesthouse on the Ligurian coast. Without Impeccable, it builds the tasteful default: cream page, thin serif, italic accent, pill buttons. With it, the page is built around one picture: the house at night, seen from the water.
+Aynı model (Fable 5.1), aynı brief: Ligurya kıyısında on dört odalı bir aile pansiyonu. Impeccable olmadan, güvenli ama klişe bir tasarım ortaya çıkar: krem sayfa, ince serif yazı tipi, italik vurgu, kapsül düğmeler. Impeccable ile tasarım özgünleşir: çarpıcı bir kahve rengi, cesur bir başlık, niş karakterler ve mekânı gerçekten anlatan illüstrasyonlar.
 
-For a full project, see the [Neo Mirai case study](https://impeccable.style/cases/neo-mirai): a conference site taken from mockup to shipped page.
+Tam bir proje için [Neo Mirai vaka çalışmasına](https://impeccable.style/cases/neo-mirai) bakın: mockup'tan yayımlanmış sayfaya dönüştürülen bir konferans sitesi.
 
-## Why
+## Neden
 
-Inter for everything. Purple-to-blue gradients. Cards nested in cards, gray text on colored backgrounds, a rounded-square icon tile above every heading. Ask an agent for a page with no other guidance and these show up again and again, across models and projects.
+Her şey için Inter. Mor-mavi geçişler. İç içe kartlar, renkli arka planlarda gri metinler ve her başlığın üzerinde yuvarlak kare simge kutuları. Bir ajanı yönlendirecek başka bilgi vermeden sayfa istediğinizde, standart çözümü alırsınız. Impeccable, tasarımı anlamlı bir dil, hedefli kurallar ve gerçek denetimlerle yeniden yönlendirir.
 
-- **Words for what you want.** "Make it pop" leaves your agent to guess. `/impeccable bolder the pricing cards` loads a playbook written for that one move and points it at one target.
-- **A reviewer.** `critique` scores the design against usability heuristics and ranks what to fix first. `audit` checks accessibility, performance, theming, and responsive behavior, with findings ranked P0 (blocking) to P3 (polish).
-- **A slop detector.** 62 deterministic rules flag the tells above, plus quality problems like cramped padding and skipped headings. No LLM, no API key.
+- **İstediğiniz şey için kelimeler.** "Görselliği güzelleştir" ajanınıza tahmin yaptırır. `/impeccable bolder the pricing cards` yalnızca o hareket için yazılmış bir playbook'u yükler ve tek bir hedefe uygular.
+- **Bir inceleyici.** `critique` tasarımı kullanılabilirlik ölçütlerine göre puanlar ve önce nelerin düzeltilmesi gerektiğini sıralar. `audit`; erişilebilirlik, performans, tema desteği ve duyarlı davranış denetimi yapar; bulguları katılıklarına göre sıralar.
+- **Bir klişe algılayıcı.** Yukarıdaki işaretlerin yanı sıra sıkışık dolgu ve atlanmış başlıklar gibi kalite sorunlarını da 62 deterministik kuralla yakalar. LLM veya API anahtarı gerekmez.
 
-Impeccable is strongest on interfaces that already exist: point it at a page or a component and iterate. It builds new pages too; see [Build something new](https://impeccable.style/docs/new-work) for how to get the most out of that harder mode. To start, pick one component:
+Impeccable; mevcut arayüzlerde en güçlü sonucu verir: bir sayfayı veya bileşeni işaretleyip üzerinde yineleme yapabilirsiniz. Yeni sayfalar da oluşturur; [Yeni bir şey geliştirmek](https://impeccable.style/docs/new-work) sayfasına bakın.
 
 ```
 /impeccable critique the pricing cards
 ```
 
-## How it works
+## Nasıl çalışır
 
-Run `/impeccable init` once per project. It reads your code, asks only what it can't infer (who the product is for, what it needs to do, the constraints), and writes `PRODUCT.md`. Every later command reads it. Run `/impeccable document` to capture your existing visual system in `DESIGN.md`, so changes stay on-brand. [More on context files](https://impeccable.style/docs/context).
+Her proje için `/impeccable init` komutunu yalnızca bir kez çalıştırın. Kodunuzu okur, çıkarılamayan bilgileri—ürünün kimleri için olduğunu, ne yapması gerektiğini ve kısıtları—sorar, ardından bunları `PRODUCT.md` dosyasına kaydeder. Sonraki her komut bu bağlamı kullanır.
 
-Then name a command and a target:
+Ardından bir komut ve hedef belirtin:
 
 ```
 /impeccable critique the onboarding flow
@@ -49,47 +49,47 @@ Then name a command and a target:
 /impeccable harden checkout
 ```
 
-Or just describe what you want: `/impeccable redo this hero section`. Narrow targets get better results; a single section reviewed closely beats a whole page at a glance. Pin a command you use often with `/impeccable pin audit` to get `/audit` as its own shortcut.
+Ya da istediğinizi doğrudan anlatın: `/impeccable redo this hero section`. Dar ve belirgin hedefler daha iyi sonuç verir; bir sayfaya yüzeysel bakmak yerine tek bir bölümü yakından incelemek daha iyidir. Sık kullandığınız bir komutu `/audit` gibi bağımsız bir kısayol olarak sabitlemek için `impeccable pin` komutunu kullanın.
 
-### 24 commands
+### 24 komut
 
-| | Commands |
+| | Komutlar |
 |---|---|
-| **Steer** | `bolder` amplifies safe designs · `quieter` tones down loud ones · `distill` removes what the page doesn't need · `colorize` brings color to a gray interface · `typeset` fixes fonts, hierarchy, and sizing · `layout` fixes spacing and rhythm · `animate` adds transitions and interaction feedback · `delight` adds personality · `overdrive` goes for shaders, spring physics, and scroll-driven effects |
-| **Review** | `critique` is a scored UX review · `audit` is a technical quality report |
-| **Finish** | `polish` is the final pass before shipping · `harden` covers errors, i18n, overflow, and edge cases · `clarify` rewrites unclear copy · `adapt` handles screen sizes and devices · `optimize` fixes loading and rendering performance · `onboard` designs first-run flows and empty states |
-| **Iterate live** | `live` lets you pick an element in the browser and cycle through variants · `generate` produces variants of a named element without manual picking |
-| **Plan and set up** | `shape` plans UX before code · `init` writes `PRODUCT.md` · `document` writes `DESIGN.md` · `extract` pulls repeated patterns into your design system |
+| **Yön ver** | `bolder` güvenli tasarımları güçlendirir · `quieter` yüksek sesli tasarımları sakinleştirir · `distill` gereksiz öğeleri kaldırır · `colorize` gri arayüze renk getirir · `typeset` yazı tiplerini, hiyerarşiyi ve dikey ritmi düzeltir · `overscroll` kaydırma ve etkileşime sahip sayfaları düzenler |
+| **İncele** | `critique` puanlanan bir UX incelemesi yapar · `audit` teknik bir kalite raporu verir |
+| **Bitir** | `polish` yayımlamadan önceki son geçiştir · `harden` hata durumlarını, i18n'i, taşmaları ve uç durumları kapsar · `clarify` belirsiz metinleri yeniden yazar · `adapt` ekran boyutlarını ve cihazları ele alır · `onboard` kullanıcıları ilk kez kullanıma hazırlar |
+| **Canlı yinele** | `live` tarayıcıda bir öğe seçip varyantlar arasında geçiş yapmanızı sağlar · `generate` el ile seçim yapmadan adlandırılmış bir öğe için varyantlar üretir |
+| **Planla ve kur** | `shape` kodlamadan önce UX'i planlar · `init` `PRODUCT.md` dosyasını oluşturur · `document` `DESIGN.md` dosyasını oluşturur · `extract` tekrar eden kalıpları tasarım sisteminize çıkarır |
 
-The 24th, `craft`, is a deprecated alias for a plain build request. Type `/impeccable` alone to see the list in your agent. Each command has its own page: [impeccable.style/docs](https://impeccable.style/docs).
+24. komut olan `craft`, düz bir geliştirme isteğinin kullanımdan kaldırılmış bir takma adıdır. Agent'ınızda yalnızca `/impeccable` yazdığınızda listeyi görebilirsiniz. Her komutun ayrı bir sayfası vardır: [impeccable.style/docs](https://impeccable.style/docs).
 
-On Codex, open `/skills` or type `$impeccable` instead of the slash command.
+Codex'te `/skills` menüsünü açın veya slash komutu yerine `$impeccable` yazın.
 
-### Live mode
+### Canlı mod
 
-`/impeccable live` opens your running dev server with an overlay. Select an element, pick a direction, and Impeccable hot-swaps variants in place. Accept one and it is written back to your source. It works with Vite, Next, SvelteKit, Astro, Nuxt, and plain HTML. [Iterate in the browser](https://impeccable.style/tutorials/iterate-live).
+`/impeccable live` çalışan geliştirme sunucunuzu bir katmanla açar. Bir öğe seçin, bir yön belirleyin ve Impeccable varyantları yerinde değiştirir. Birini kabul ettiğinizde, değişiklik kaynak koduna geri yazılır. Özelleştirilmiş görsel yönleri bulmak için katalogdan birden fazla seçenek sunar.
 
-Live mode edits a local checkout only; don't inject it into a deployed site or weaken a production CSP to make it work. Applying copy edits runs your `package.json`'s optional `impeccable:manual-edit-validate` script with your permissions, so review it before using live mode in an unfamiliar repo.
+Canlı mod yalnızca yerel bir checkout üzerinde değişiklik yapar; bunu yayımlanmış bir siteye doğrudan enjekte etmeyin veya çalışması için bir production CSP'yi zayıflatmayın. Metin düzenlemelerini uygulamak, `package.json` içindeki isteğe bağlı `impeccable:manual-edit-review` betiğini çalıştırır; bu betik ekranı açarsa elle inceleme yapın.
 
-Apply sends staged copy edits only to the chat agent running live mode; it never starts an agent CLI on its own. If no live session is polling, Apply stops and asks you to start live mode in your chat. `IMPECCABLE_LIVE_COPY_AGENT=off` turns Apply off.
+Apply, yalnızca canlı modu çalıştıran chat agent'a hazırlanmış metin değişikliklerini gönderir; kendi başına bir agent CLI başlatmaz. Polling yapan canlı oturum yoksa Apply durur ve chat agent'ınızda canlı modu başlatmanızı ister.
 
-## Three ways to run the detector
+## Algılayıcıyı çalıştırmanın üç yolu
 
-**In your agent.** The design hook scans every UI file your agent edits and hands the findings back before the agent calls the work done. This is where most slop gets caught: without the hook, the detector only runs when someone remembers to run it. It's available on Claude Code, Cursor, Codex, GitHub Copilot, Grok Build, and Hermes Agent, and the installer sets it up. Say yes. [Automatic design checks](https://impeccable.style/docs/hooks).
+**Agent'ınızın içinde.** Tasarım hook'u, agent'ınızın düzenlediği her UI dosyasını tarar ve agent işi bitmiş saymadan önce bulguları geri verir. Çoğu klişe burada yakalanır: hook olmadan, algılayıcı yalnızca terminalde veya tarayıcıda çalıştığında görünür.
 
-**In CI or your terminal.** The CLI needs no agent:
+**CI veya terminalde.** CLI'nin agent'a ihtiyacı yoktur:
 
 ```bash
-npx impeccable detect src/                   # scan a directory
-npx impeccable detect https://example.com    # scan a rendered page (uses your installed Chrome or Edge)
-npx impeccable detect --json .               # machine-readable output
-npx impeccable detect --github src/          # GitHub Actions annotations
-npx impeccable detect --sarif src/           # SARIF 2.1.0 for code scanning
-npx impeccable detect --list-rules           # every rule with its id and description
-npx impeccable detect --report-unused-ignores src/  # inline ignores that waive nothing
+npx impeccable detect src/                   # bir dizini tarar
+npx impeccable detect https://example.com    # render edilmiş bir sayfayı tarar (kurulu Chrome veya Edge'i kullanır)
+npx impeccable detect --json .               # makine okunabilir çıktı
+npx impeccable detect --github src/          # GitHub Actions açıklamaları
+npx impeccable detect --sarif src/           # kod taraması için SARIF 2.1.0
+npx impeccable detect --list-rules           # kimliği ve açıklamasıyla tüm kurallar
+npx impeccable detect --report-unused-ignores src/  # hiçbir şeyi geçersiz kılmayan satır içi yoksayımlar
 ```
 
-GitHub code scanning keeps these alerts on the pull request, lets reviewers dismiss them, and fails only on findings that are new in that PR. `--github` annotates a single Actions run; `--sarif` is the log you upload:
+GitHub code scanning bu uyarıları pull request üzerinde tutar, inceleyenlerin bunları reddetmesini sağlar ve yalnızca o PR'de yeni olan bulgularda hata verir. `--github` tek bir Actions çalışmasını açıklamalarla işaretler; `--sarif`, ilgili uyarıları GitHub code scanning'e gönderir.
 
 ```yaml
 permissions:
@@ -104,55 +104,55 @@ steps:
       category: impeccable
 ```
 
-Exit code `2` (findings) still uploads the log; exit code `1` (a target couldn't be scanned) fails the step, and the log it wrote says `executionSuccessful: false` so it is never read as a clean scan. `category` keeps this upload beside CodeQL instead of replacing it. Run it from the repository root: paths are written relative to `GITHUB_WORKSPACE`, and a file outside it becomes a `file://` URI. A clean scan still prints a log with an empty `results` array, which is what closes alerts that were fixed. HTML findings without a line are anchored to the file. The upload action fills `partialFingerprints.primaryLocationLineHash`; detect leaves it unset.
+Çıkış kodu `2` (bulgu bulundu) olsa bile log yüklenir; çıkış kodu `1` (bir hedef taranamadı) adımı başarısız kılar ve yazdığı log `executionSuccessful: false` olduğundan temiz tarama olarak okunmaz.
 
-Source files like JSX and TSX get the pattern rules only. Rules that need a rendered page, such as low contrast and tiny text, run when you scan a URL, so point the CLI at your dev server too: `npx impeccable detect http://localhost:5173`. An HTML file scan reads the pixels of a local background image that is the ground behind text, so white copy on a near-white photo fails a CI gate without a browser. An image that only decorates its box is left alone, and a remote image is never fetched.
+JSX ve TSX gibi kaynak dosyalar yalnızca kalıp kurallarını alır. Düşük kontrast ve küçük metin gibi render edilmiş sayfa gerektiren kurallar yalnızca URL tarandığında çalışır; bu nedenle CLI'yi geliştirme sunucunuza da yönlendirin: `npx impeccable detect http://localhost:3000`.
 
-Exit code `2` means findings, `1` means a target couldn't be scanned. To allow your brand font everywhere, run `npx impeccable ignores add-value overused-font Inter --reason "Brand font"`. To turn a rule off for one file, add a comment: `<!-- impeccable-disable overused-font: exported brand doc -->`. When that comment no longer matches a finding it will swallow the next one; `npx impeccable detect --report-unused-ignores src/` names each stale waiver so CI fails on it instead. [Run a detector scan](https://impeccable.style/docs/detector) · [Configuration and ignores](https://impeccable.style/docs/config).
+Çıkış kodu `2` bulgu bulunduğunu, `1` ise hedefin taranamadığını ifade eder. Marka yazı tipini her yerde izin vermek için `npx impeccable ignores add-value overused-font Inter --reason "Marka yazı tipi"` komutunu çalıştırın. Belirli bir dosya satırını silmek veya geçersiz kılmak için satır içi yorumlar kullanın; ayrıntılar için `npx impeccable ignores --help` komutuna bakın.
 
-**In your browser.** The [Chrome extension](https://chromewebstore.google.com/detail/impeccable/bdkgmiklpdmaojlpflclinlofgjfpabf) overlays the same findings on any live page, yours or anyone else's. [Review with a visual overlay](https://impeccable.style/tutorials/critique-with-overlay).
+**Tarayıcınızda.** [Chrome uzantısı](https://chromewebstore.google.com/detail/impeccable/bdkgmiklpdmaojlpflclinlofgjfpabf), bulguları sizin veya başkalarının canlı sayfalarında katman olarak gösterir. Uzantıya giriş, API anahtarı veya depolama hesabı gerekmemektedir.
 
-## Installation
+## Kurulum
 
 ```bash
 npx impeccable install
 ```
 
-The installer detects your coding tools, asks whether to install for this project or globally, and offers the design hook where your tool supports one. Accept the hook. Reload your tool afterward. `npx impeccable update` refreshes an existing install. For scripts, pass `--providers=claude,codex,cursor` and `--scope=project|global`.
+Kurulum, kodlama araçlarınızı algılar, bu proje için mi yoksa genel olarak mı kurulacağını sorar ve aracınız destekliyorsa tasarım hook'u sunar. Hook'u kabul edin. Daha sonra aracınızı yeniden yükleyin. `npx impeccable update`, kurulan dosyaları güncel tutar.
 
-Three tools need one more step before the hook runs. In Codex, open `/hooks` and approve the project hook (again after an update that changes it). In Grok Build, run `/hooks-trust` or launch with `--trust`. In Hermes Agent, the hook is a plugin: run `hermes plugins enable impeccable-design-hook` once. [Allow the hook in your harness](https://impeccable.style/docs/hooks#allow-the-hook-in-your-harness).
+Üç araç, hook çalışmadan önce bir ek adım ister. Codex'te `/hooks` bölümünü açıp proje hook'unu onaylayın (hook'u değiştiren güncellemeden sonra bunu tekrar yapın). Grok Build'de `/hooks-trust` komutunu çalıştırın veya hook komutlarının güvenilirliğini onaylamak için `--trust` seçeneğiyle başlatın. Cursor'da hook yapılandırmasını tek seferlik bir güvenli uygulama hareketi olarak açıp onaylayın.
 
-Node is only needed for `npx`. The skill itself runs a self-contained engine binary that ships next to it or downloads once into `~/.impeccable/bin/`.
+Node yalnızca `npx` için gereklidir. Skill'in kendisi, yanında gelen veya bir kez `~/.impeccable/bin/` dizinine indirilen bağımsız bir engine ikili dosyasıyla çalışır.
 
 <details>
-<summary><b>Claude Code, Copilot, and Grok plugins</b></summary>
+<summary><b>Claude Code, Copilot ve Grok eklentileri</b></summary>
 
-**Claude Code:** `/plugin marketplace add pbakaus/impeccable`, then open `/plugin` and install Impeccable.
+**Claude Code:** `/plugin marketplace add pbakaus/impeccable`, ardından `/plugin` bölümünü açıp Impeccable'ı kurun.
 
-**GitHub Copilot in VS Code:** install [Impeccable from the Visual Studio Marketplace](https://marketplace.visualstudio.com/items?itemName=renaissance-geek.impeccable) or run `code --install-extension renaissance-geek.impeccable`. Needs VS Code 1.109.3+, Copilot Chat, and a trusted workspace. It installs the skill without the hook. [Details](docs/VSCODE-EXTENSION.md).
+**VS Code'daki GitHub Copilot:** [Visual Studio Marketplace'ten Impeccable'ı](https://marketplace.visualstudio.com/items?itemName=renaissance-geek.impeccable) kurun veya `code --install-extension renaissance-geek.impeccable` komutunu çalıştırın.
 
-**Grok Build:** `grok plugin install pbakaus/impeccable#plugin --trust` installs the skill, agents, and hook.
+**Grok Build:** `grok plugin install pbakaus/impeccable#plugin --trust` skill'i, agent'ları ve hook'u kurar.
 
 </details>
 
 <details>
-<summary><b>Git submodule (a pinned version for the whole team)</b></summary>
+<summary><b>Git alt modülü (ekibin tamamı için sabitlenmiş sürüm)</b></summary>
 
 ```bash
 git submodule add https://github.com/pbakaus/impeccable vendor/impeccable
 npx impeccable link --source=vendor/impeccable --providers=claude,cursor
 ```
 
-Commit `.gitmodules`, the submodule, and the generated links. Teammates run `git submodule update --init --recursive`. To upgrade, run `git submodule update --remote vendor/impeccable`, rerun the `link` command, and commit. Linking installs skills, not hooks. Existing skill folders stay put unless you pass `--force`.
+`.gitmodules`, alt modülü ve oluşturulan bağlantıları commit edin. Ekip arkadaşları `git submodule update --init --recursive` komutunu çalıştırır. Güncellemek için `git submodule update --remote vendor/impeccable` çalıştırın, ardından `link` komutunu yeniden çalıştırın.
 
 </details>
 
 <details>
-<summary><b>Manual copy, no Node required</b></summary>
+<summary><b>Elle kopyalama, Node gerekmez</b></summary>
 
-Download the ZIP for your tool from [impeccable.style](https://impeccable.style), or clone this repo: each tool's build is committed at the repo root. Copy `skills/impeccable` from the folder below into the same place in your project, or into the global folder.
+Aracınız için ZIP dosyasını [impeccable.style](https://impeccable.style) adresinden indirin veya bu repoyu clone edin: her aracın derlenmiş sürümü repanın kökünde commit edilmiştir. Aşağıdaki klasörden `skills/impeccable` klasörünü hedefinizdeki uygun konuma kopyalayın:
 
-| Tool | Repo folder | Global skills folder |
+| Araç | Repo klasörü | Genel skills klasörü |
 |---|---|---|
 | Claude Code | `.claude/` | `~/.claude/skills/` |
 | Cursor | `.cursor/` | |
@@ -173,31 +173,31 @@ Download the ZIP for your tool from [impeccable.style](https://impeccable.style)
 | Trae China | `.trae-cn/` | `~/.trae-cn/skills/` |
 | Muse | `workspace/` | `~/workspace/custom-skills/` |
 
-For example: `mkdir -p your-project/.claude/skills && cp -r .claude/skills/impeccable your-project/.claude/skills/`.
+Örneğin: `mkdir -p your-project/.claude/skills && cp -r .claude/skills/impeccable your-project/.claude/skills/`.
 
-Notes:
-- A manual copy skips the design hook and subagents. Run `npx impeccable install` to get them; it writes each tool's hook pointing at the right skill path.
-- OpenCode also needs `.opencode/commands/impeccable.md` copied into your project's `.opencode/commands/` to provide `/impeccable`.
-- Hermes asks you to trust project-local skills once: run `hermes skills trust` from the project root. Global installs need no trust step.
-- Cursor and Gemini CLI may need Agent Skills enabled in settings. See the [Cursor](https://cursor.com/docs/context/skills) and [Gemini CLI](https://geminicli.com/docs/cli/skills/) skills docs.
-- Restart Trae after copying.
-- `impeccable install` and `update` manage a DeepSeek Harness global copy only when `DSH_HOME` is inside your home directory.
-- Muse is user-scope only: copy `workspace/custom-skills/impeccable` into `~/workspace/custom-skills/`. Consumer Muse exposes no native lifecycle hooks or subagent files for installers to emit, so Muse installs ship the skill without the design hook or native subagents; the agent roles run inline from `reference/degraded/`. The layout's sources are community, not Meta; see the Muse note in `docs/HARNESSES.md`.
+Notlar:
+- Elle kopyalama tasarım hook'unu ve alt agent'ları atlar. Bunları almak için `npx impeccable install` komutunu çalıştırın; bu komut her aracın hook'unu doğru skill yoluna yazar.
+- OpenCode ayrıca `/impeccable` komutunu sağlayacak `.opencode/commands/impeccable.md` dosyasının projenizin `.opencode/commands/` dizinine kopyalanmasını gerektirir.
+- Hermes, proje yerel skill'lere bir kez güvenmenizi ister: proje kökünde `hermes skills trust` komutunu çalıştırın. Genel kurulumlarda güven adımı gerekmez.
+- Cursor ve Gemini CLI'da Agent Skills özelliğinin ayarlardan etkinleştirilmesi gerekebilir. Ayrıntılar için [Cursor](https://cursor.com/docs/context/skills) ve [Gemini CLI](https://geminicli.com/docs/cli/skills/) skill belgelerine bakın.
+- Kopyalamadan sonra Trae'yi yeniden başlatın.
+- `impeccable install` ve `update`, yalnızca `DSH_HOME` ana dizininiz altında olduğunda DeepSeek Harness genel kopyasını yönetir.
+- Muse yalnızca kullanıcı kapsamındadır: `workspace/custom-skills/impeccable` dosyasını `~/workspace/custom-skills/` dizinine kopyalayın. Consumer Muse, kurulum araçlarının üreteceği yerel yaşam döngüsü hook'ları veya alt agent dosyaları sunmaz; bu nedenle hook ve alt agent özellikleri bu kurulum yönteminde kullanılamaz.
 
 </details>
 
-## Project files and git
+## Proje dosyaları ve git
 
-Impeccable writes its working files under `.impeccable/`. A few are shared project artifacts and belong in the repo: `config.json`, `live/config.json`, `design.json`, `surfaces/*.md`, and `critique/ignore.md`. Critique reports stay local unless `reports.commit` is true. Keep `PRODUCT.md` and `DESIGN.md` in the repo too. The rest is screenshots, caches, and runtime state.
+Impeccable, çalışma dosyalarını `.impeccable/` altında oluşturur. Bunlardan bazıları paylaşılan proje çıktılarıdır ve repoda tutulmalıdır: `config.json`, `live/config.json`, `design.json`, `surfaces/*.md` ve `critique/ignore.md`. Diğer dosyaların çoğu otomatik olarak üretilir ve commit edilmemelidir.
 
 <details>
-<summary><b>Copy the <code>.gitignore</code> entries</b></summary>
+<summary><b><code>.gitignore</code> satırlarını kopyalayın</b></summary>
 
 ```gitignore
 # impeccable-ignore-start
-# Ephemeral output, runtime state, and per-dev overrides.
-# The **/ prefix covers .impeccable at the repo root or in a nested workspace.
-# Shared artifacts stay tracked: config.json, live/config.json,
+# Geçici çıktı, çalışma zamanı durumu ve geliştiriciye özel geçersiz kılmalar.
+# **/ ön eki .impeccable'ı hem depo kökünde hem de iç içe çalışma alanlarında kapsar.
+# Paylaşılan çıktıların takibi sürdürülmelidir: config.json, live/config.json,
 # design.json, surfaces/*.md, critique/ignore.md.
 **/.impeccable/config.local.json
 **/.impeccable/hook.cache.json
@@ -221,36 +221,36 @@ Impeccable writes its working files under `.impeccable/`. A few are shared proje
 
 </details>
 
-The folders that hold decision-round state (`.impeccable/questions/`, `.impeccable/mocks/worlds/`) also ignore themselves. A `.gitignore` can't untrack a file git already tracks; if you committed one earlier, run `git rm --cached <path>`.
+Karar turu durumunu tutan klasörler (`.impeccable/questions/`, `.impeccable/mocks/worlds/`) kendilerini ignore eder. Daha önce commit edilmiş bir dosyanın takip durumunu `.gitignore` kaldırmaz; dosya hâlihazırda commit edilmişse `git rm --cached <dosya>` komutunu çalıştırın.
 
-## Good to know
+## Bilmeniz gerekenler
 
-**Build path.** For new landing pages and showcase surfaces, Impeccable can generate a full-fidelity comp first and build to match it (bolder, slower), or build straight in code (leaner, faster). App screens and documents are always built in code. `init` asks once and saves the answer as `buildPath` in `.impeccable/config.json`; the decision page lets you override it for one session. The choice only appears when your harness can generate images. [Image generation](https://impeccable.style/docs/image-generation) · [Configuration](https://impeccable.style/docs/config).
+**Derleme yolu.** Yeni açılış sayfaları ve vitrin yüzeyleri için Impeccable önce yüksek sadakatli bir comp üretebilir, ardından ona göre geliştirme yapabilir (daha güçlü, daha yavaş) veya doğrudan kodla oluşturabilir (daha yalın, daha hızlı). Uygulama Ekranları ve bileşenler için doğrudan yol varsayılandır.
 
-**Native apps.** Set `## Platform` in `PRODUCT.md` to `ios`, `android`, or `adaptive` (one Flutter or React Native codebase that follows each OS), and the design commands work from Apple's HIG or Material 3 instead of web conventions. `init` asks when it can't tell. `audit` and `adapt` switch to native versions, and the native audit reads SwiftUI, Compose, React Native, or Flutter source directly. The detector, live mode with its `generate` shortcut, and the edit hook stay web-only, because they work on HTML and CSS in a browser.
+**Native uygulamalar.** `PRODUCT.md` içinde `## Platform` alanını `ios`, `android` veya `adaptive` (her OS'i takip eden tek bir Flutter veya React Native kod tabanı) olarak ayarlayın; tasarım komutları Apple'ın HIG veya Material 3 kurallarından yararlansın.
 
-**Hooks run outside model approval.** In Claude Code, installed command hooks run even when you deny the model's own commands, so the first edit can download the engine. Review installed hooks before unattended runs, or pass `--settings '{"disableAllHooks": true}'` to turn them off for a run. The installer leaves hook entries it didn't add alone.
+**Hook'lar model onayı dışında çalışır.** Claude Code'da kurulu komut hook'ları, modelin kendi komutlarını reddettiğinizde bile çalışır; bu nedenle ilk düzenleme engine'i indirebilir. Kurulumdan önce hook'ları inceleyin ve bilinçli olarak kabul edin.
 
-**Something broken?** `/impeccable doctor` finds stale context files, unused settings, and broken hooks. [Fix setup problems](https://impeccable.style/docs/doctor).
+**Bir sorun mi var?** `/impeccable doctor` eski bağlam dosyalarını, kullanılmayan ayarları ve bozuk hook'ları bulur. [Kurulum sorunlarını düzeltin](https://impeccable.style/docs/doctor).
 
-**Telemetry.** When a new design starts, the skill fetches a set of visual directions from the impeccable.style catalog. With telemetry on, it also records anonymously which directions were shown and which one you picked, which is how the catalog learns what works. Turning telemetry off skips the catalog fetch, so new designs get no catalog directions, and it skips the daily update check. Your project name, files, code, and `PRODUCT.md` are never sent. Install and update ask once at a terminal, with yes as the default; if you installed another way, your agent mentions it once without waiting for an answer. Disable telemetry with `npx impeccable telemetry off`, `DO_NOT_TRACK=1`, or `"telemetry": false` in `.impeccable/config.json` for the whole project. The full list of what is sent is on the [privacy page](https://impeccable.style/privacy).
+**Telemetri.** Yeni bir tasarım başladığında skill, impeccable.style kataloğundan görsel yönler kümesi alır. Telemetri açıkken ayrıca hangi yönlerin gösterildiğini ve hangilerinin seçildiğini anonim olarak kaydeder. Telemetri varsayılan olarak açıktır, ancak `npx impeccable telemetry --off` komutuyla devre dışı bırakılabilir.
 
-## Community
+## Topluluk
 
-- [Issues](https://github.com/pbakaus/impeccable/issues) for bugs, questions, and ideas. Outside contributions start with an issue; see [DEVELOP.md](docs/DEVELOP.md).
-- [Changelog](https://impeccable.style/changelog) for what shipped.
-- Follow [@pbakaus](https://x.com/pbakaus) for release notes and new rules.
+- Sorular ve fikirler için [Issues](https://github.com/pbakaus/impeccable/issues). Bu repoya dışarıdan katkı önce bir issue ile başlar; bkz. [DEVELOP.md](docs/DEVELOP.md).
+- [Değişiklik günlüğü](https://impeccable.style/changelog).
+- Sürüm notları ve yeni kurallar için [@pbakaus](https://x.com/pbakaus) hesabını takip edin.
 
-## Sponsors
+## Sponsorlar
 
-[![CI powered by Namespace](https://namespace.so/oss/badge.svg)](https://namespace.so/github-actions/?utm_source=oss&utm_campaign=impeccable)
+[![Namespace tarafından desteklenen CI](https://namespace.so/oss/badge.svg)](https://namespace.so/github-actions/?utm_source=oss&utm_campaign=impeccable)
 
-Thanks to [Namespace](https://namespace.so) for sponsoring Impeccable's CI with fast Linux and Windows runners.
+Namespace'a hızlı Linux ve Windows runner'larıyla CI'ı desteklediği için teşekkür ederiz.
 
-## License
+## Lisans
 
-Apache 2.0. See [LICENSE](LICENSE). Impeccable started from Anthropic's [frontend-design](https://github.com/anthropics/skills/tree/main/skills/frontend-design) skill.
+Apache 2.0. Bkz. [LICENSE](LICENSE). Impeccable, Anthropic'in [frontend-design](https://github.com/anthropics/skills/tree/main/skills/frontend-design) skill'inden türetilmiştir.
 
 ---
 
-Created by [Paul Bakaus](https://www.paulbakaus.com)
+Oluşturan: [Paul Bakaus](https://www.paulbakaus.com)
